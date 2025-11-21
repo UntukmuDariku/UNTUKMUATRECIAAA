@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knew you would say yes!</title>
+    <link rel="stylesheet" href="./yes_style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="header_text">Mwhehe ketebakk dahh bakal milih ini!</h1>
+        <div class="gif_container">
+            <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmo3c3l5ODh3ZGN6NHhhaDE2Mjg1ZjkwOXczdDFxbWM3dTBtaW9zaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/9XY4f3FgFTT4QlaYqa/giphy.gif">
+        </div>
+        <div class="controls">
+            <button id="audio-toggle" class="audio-btn">Play Music</button>
+            <button id="replay-btn" class="replay-btn">Replay</button>
+        </div>
+        <div id="hearts" aria-hidden="true"></div>
+
+        <div class="volume-visual">
+            <div class="volume-container">
+                <label for="volume-slider">Volume</label>
+                <input id="volume-slider" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume slider">
+            </div>
+            <canvas id="visualizer" width="800" height="120" aria-hidden="true"></canvas>
+        </div>
+    </div>
+
+    <audio id="bg-audio" src="Blue.mp3" loop preload="auto" crossorigin="anonymous" autoplay playsinline></audio>
+
+    <div id="enable-audio-overlay" class="audio-overlay" aria-hidden="true">
+        <div class="overlay-card">
+            <p id="overlay-msg">Click to enable audio</p>
+            <button id="enable-audio-btn" class="audio-btn">Enable Sound</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
